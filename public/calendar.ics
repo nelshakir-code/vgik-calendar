@@ -2042,23 +2042,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:vgik-12b6583e@rasp.vgik.info
-DTSTAMP:20261216T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T185000
-DTEND;TZID=Europe/Moscow:20261216T202000
-SUMMARY:Мастерство актера
-LOCATION:Исторический\, ауд. зал 3-ий (316)
-DESCRIPTION:Преподаватель: Гуркина И. Н.\nГрупп
- а: 1 Мастерская Алибекова А. С. (2026)\nРаспис
- ание автоматически обновляется с сайта 
- ВГИКа.
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-1
- 4&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:vgik-6cbc9f4e@rasp.vgik.info
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T083000
@@ -2163,23 +2146,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:vgik-a099ae2e@rasp.vgik.info
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T185000
-DTEND;TZID=Europe/Moscow:20261223T202000
-SUMMARY:Мастерство актера
-LOCATION:Исторический\, ауд. зал 3-ий (316)
-DESCRIPTION:Преподаватель: Гуркина И. Н.\nГрупп
- а: 1 Мастерская Алибекова А. С. (2026)\nРаспис
- ание автоматически обновляется с сайта 
- ВГИКа.
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-2
- 1&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:vgik-2853bd1e@rasp.vgik.info
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Moscow:20261230T083000
@@ -2273,23 +2239,6 @@ DTSTART;TZID=Europe/Moscow:20261230T171000
 DTEND;TZID=Europe/Moscow:20261230T184000
 SUMMARY:Мастерство актера
 LOCATION:Новый\, ауд. 602-1
-DESCRIPTION:Преподаватель: Гуркина И. Н.\nГрупп
- а: 1 Мастерская Алибекова А. С. (2026)\nРаспис
- ание автоматически обновляется с сайта 
- ВГИКа.
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-2
- 8&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:vgik-5a293c9e@rasp.vgik.info
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=Europe/Moscow:20261230T185000
-DTEND;TZID=Europe/Moscow:20261230T202000
-SUMMARY:Мастерство актера
-LOCATION:Исторический\, ауд. зал 3-ий (316)
 DESCRIPTION:Преподаватель: Гуркина И. Н.\nГрупп
  а: 1 Мастерская Алибекова А. С. (2026)\nРаспис
  ание автоматически обновляется с сайта 
