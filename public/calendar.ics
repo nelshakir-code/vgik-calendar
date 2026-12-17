@@ -1188,24 +1188,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:vgik-b3fd0d0d@rasp.vgik.info
-DTSTAMP:20270101T000000Z
-DTSTART;TZID=Europe/Moscow:20270101T101000
-DTEND;TZID=Europe/Moscow:20270101T114000
-SUMMARY:Физическая культура и спорт
-LOCATION:Новый\, ауд. зал 910
-DESCRIPTION:Преподаватель: Драгунская Е. Б. \, К
- удрявцева О. Н. \, Манцева Ю. А.\nГруппа: 1 Ма
- стерская Алибекова А. С. (2026)\nРасписание 
- автоматически обновляется с сайта ВГИКа
- .
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-2
- 8&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:vgik-f1313959@rasp.vgik.info
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Moscow:20270101T135000
@@ -1286,24 +1268,6 @@ DESCRIPTION:Преподаватель: Матюшина Е. А.\nГруп
  па: 1 Мастерская Алибекова А. С. (2026)\nРаспи
  сание автоматически обновляется с сайта
   ВГИКа.
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-11-3
- 0&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:vgik-b4b0a139@rasp.vgik.info
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Moscow:20261204T101000
-DTEND;TZID=Europe/Moscow:20261204T114000
-SUMMARY:Физическая культура и спорт
-LOCATION:Новый\, ауд. зал 910
-DESCRIPTION:Преподаватель: Драгунская Е. Б. \, К
- удрявцева О. Н. \, Манцева Ю. А.\nГруппа: 1 Ма
- стерская Алибекова А. С. (2026)\nРасписание 
- автоматически обновляется с сайта ВГИКа
- .
 URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
  ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-11-3
  0&work_week=6
@@ -1398,24 +1362,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:vgik-65c6df17@rasp.vgik.info
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T101000
-DTEND;TZID=Europe/Moscow:20261211T114000
-SUMMARY:Физическая культура и спорт
-LOCATION:Новый\, ауд. зал 910
-DESCRIPTION:Преподаватель: Драгунская Е. Б. \, К
- удрявцева О. Н. \, Манцева Ю. А.\nГруппа: 1 Ма
- стерская Алибекова А. С. (2026)\nРасписание 
- автоматически обновляется с сайта ВГИКа
- .
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-0
- 7&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:vgik-46ad12cf@rasp.vgik.info
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T135000
@@ -1503,24 +1449,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:vgik-1a7e44c0@rasp.vgik.info
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T101000
-DTEND;TZID=Europe/Moscow:20261218T114000
-SUMMARY:Физическая культура и спорт
-LOCATION:Новый\, ауд. зал 910
-DESCRIPTION:Преподаватель: Драгунская Е. Б. \, К
- удрявцева О. Н. \, Манцева Ю. А.\nГруппа: 1 Ма
- стерская Алибекова А. С. (2026)\nРасписание 
- автоматически обновляется с сайта ВГИКа
- .
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-1
- 4&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:vgik-b20d60e0@rasp.vgik.info
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T135000
@@ -1601,24 +1529,6 @@ DESCRIPTION:Преподаватель: Матюшина Е. А.\nГруп
  па: 1 Мастерская Алибекова А. С. (2026)\nРаспи
  сание автоматически обновляется с сайта
   ВГИКа.
-URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
- ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-2
- 1&work_week=6
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:vgik-ee3d4004@rasp.vgik.info
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T101000
-DTEND;TZID=Europe/Moscow:20261225T114000
-SUMMARY:Физическая культура и спорт
-LOCATION:Новый\, ауд. зал 910
-DESCRIPTION:Преподаватель: Драгунская Е. Б. \, К
- удрявцева О. Н. \, Манцева Ю. А.\nГруппа: 1 Ма
- стерская Алибекова А. С. (2026)\nРасписание 
- автоматически обновляется с сайта ВГИКа
- .
 URL:https://rasp.vgik.info/sections/raspisanie/index.php?sec=schedule&semes
  ter=2026.1&faculty_id=22&gid=1%2C551&auditory_id=0&schedule_week=2026-12-2
  1&work_week=6
